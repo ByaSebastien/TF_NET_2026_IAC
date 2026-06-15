@@ -1,0 +1,1 @@
+az deployment sub what-if --template-file main.bicep --location=westeurope
